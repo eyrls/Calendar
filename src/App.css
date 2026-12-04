@@ -1,0 +1,8 @@
+.app-container {
+  min-height: 100vh;
+  background-color: rgb(166, 219, 201);
+  transition: background-color 0.3s ease;
+}
+.app-container.dark-mode {
+  background-color: rgb(34, 34, 34);
+}

@@ -1,0 +1,36 @@
+.calendar-page {
+  padding: 2rem;
+  min-height: calc(100vh - 80px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.calendar-container {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.dark-mode .calendar-container {
+  background: #16213e;
+  color: white;
+}
+
+.calendar-container h2 {
+  margin-top: 0;
+  color: #1e3a5f;
+}
+
+.dark-mode .calendar-container h2 {
+  color: #989585;
+}
+
+.calendar-container p {
+  color: #666;
+}
+
+.dark-mode .calendar-container p {
+  color: #ccc;
+}
